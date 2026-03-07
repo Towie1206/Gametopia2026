@@ -1,0 +1,11 @@
+Model Information:
+* title:	SM_ Wrench_11B
+* source:	https://sketchfab.com/3d-models/sm--wrench-11b-dab2031bb6da485d93c402eb230edac5
+* author:	Peter Gatchev (https://sketchfab.com/petar.gachev)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "SM_ Wrench_11B" (https://sketchfab.com/3d-models/sm--wrench-11b-dab2031bb6da485d93c402eb230edac5) by Peter Gatchev (https://sketchfab.com/petar.gachev) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

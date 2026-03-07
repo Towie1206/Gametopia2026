@@ -1,0 +1,11 @@
+Model Information:
+* title:	Old Hammer
+* source:	https://sketchfab.com/3d-models/old-hammer-613ee4f92c03406db684cc6fb1838cf4
+* author:	AgnieszkaAnt (https://sketchfab.com/AgnieszkaAnt)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Old Hammer" (https://sketchfab.com/3d-models/old-hammer-613ee4f92c03406db684cc6fb1838cf4) by AgnieszkaAnt (https://sketchfab.com/AgnieszkaAnt) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
